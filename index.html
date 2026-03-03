@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CareerLaunch Academy</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header>
+  <h1>CareerLaunch 🚀</h1>
+  <nav>
+    <button class="ghost" onclick="showPage('home')">Home</button>
+    <button class="ghost" onclick="showPage('courses')">Courses</button>
+    <button class="ghost" onclick="showPage('tests')">Tests</button>
+    <button class="primary" onclick="showPage('login')">Login</button>
+  </nav>
+</header>
+
+<!-- HOME PAGE -->
+<section id="home">
+  <h2>Welcome to CareerLaunch Academy</h2>
+  <p>
+    CareerLaunch Academy is a complete career development platform designed for
+    students who want to build strong technical skills and secure internships
+    and high-paying software jobs.
+  </p>
+
+  <br>
+
+  <div class="grid">
+    <div class="card">📚 Structured Daily 2-Hour Live Interactive Classes</div>
+    <div class="card">🎥 Lifetime Access to Recorded Sessions</div>
+    <div class="card">💻 Real-Time Industry Level Projects</div>
+    <div class="card">📱 Mobile Application Development Training</div>
+    <div class="card">🧠 Advanced DSA Practice & Coding Challenges</div>
+    <div class="card">📝 Weekly Tests & Performance Evaluation</div>
+    <div class="card">📊 Personal Progress Tracking Dashboard</div>
+    <div class="card">📄 Resume Building & LinkedIn Optimization</div>
+    <div class="card">🎯 Mock Interviews (Technical + HR)</div>
+    <div class="card">🏢 Real Interview Opportunities Every 2 Months</div>
+  </div>
+
+  <br><br>
+
+  <div class="card" style="max-width:900px;margin:auto;">
+    <h3>Why Choose CareerLaunch?</h3>
+    <br>
+    <p>
+      We focus not only on teaching theory but also on practical implementation.
+      Students work on real-world projects, participate in coding contests,
+      and prepare for product-based company interviews.
+    </p>
+    <br>
+    <p>
+      Our performance-based interview program ensures that top-performing
+      students are directly guided towards internship and job opportunities.
+      We believe in skill-based growth, consistent practice, and real exposure
+      to technical interviews.
+    </p>
+    <br>
+    <p>
+      Whether you are a beginner or an advanced learner, CareerLaunch provides
+      structured learning paths in Full Stack Development, Advanced DSA,
+      AI & Machine Learning, Cloud & DevOps, Mobile Development, Cybersecurity,
+      and Data Engineering.
+    </p>
+  </div>
+</section>
+
+<!-- LOGIN -->
+<section id="login" class="hidden">
+  <div class="card form-card">
+    <h3>Login / Signup</h3>
+    <input type="email" placeholder="Email">
+    <input type="password" placeholder="Password">
+    <select id="role">
+      <option value="student">Student</option>
+      <option value="admin">Admin</option>
+    </select>
+    <button type="button" class="primary" onclick="login()">
+  Continue
+</button>
+  </div>
+</section>
+
+<!-- STUDENT DASHBOARD -->
+<section id="studentDashboard" class="hidden">
+  <h2>Student Dashboard</h2>
+  <div class="grid">
+    <div class="card">Enrolled Courses: Full Stack, DSA, AI</div>
+    <div class="card">Performance: 85%</div>
+    <div class="card">Interview Status: Eligible</div>
+  </div>
+</section>
+
+<!-- ADMIN DASHBOARD -->
+<section id="adminDashboard" class="hidden">
+  <h2>Admin Dashboard</h2>
+  <div class="grid">
+    <div class="card">Total Students: 120</div>
+    <div class="card">Active Courses: 8</div>
+    <div class="card">Next Interview Drive: March</div>
+    <div id="adminPayments"></div>
+<button class="primary" onclick="loadPendingPayments()">
+  View Pending Payments
+</button>
+  </div>
+  
+</section>
+
+<!-- COURSES PAGE -->
+<section id="courses" class="hidden">
+  <h2>Our Programs</h2>
+  <div class="grid">
+    <div class="card" onclick="showCourseDetails('fullstack')">Full Stack Developer</div>
+    <div class="card" onclick="showCourseDetails('dsa')">Advanced DSA & System Design</div>
+    <div class="card" onclick="showCourseDetails('ai')">AI, Cloud & DevOps</div>
+    <div class="card" onclick="showCourseDetails('mobile')">Mobile App Development</div>
+    <div class="card" onclick="showCourseDetails('cyber')">Cybersecurity & Web3</div>
+    <div class="card" onclick="showCourseDetails('data')">Data Engineering</div>
+  </div>
+
+  <br>
+
+  <!-- Course Details Box -->
+  <div id="courseDetails" class="card hidden" style="max-width:700px;margin:auto;"></div>
+</section>
+
+<!-- TEST PORTAL -->
+<section id="tests" class="hidden">
+  <h2>Weekend Test Portal</h2>
+  <div class="card form-card">
+    <p>Weekly Assessment</p>
+    <p>Duration: 90 Minutes</p>
+    <button class="primary">Get a course! Start a Test</button>
+  </div>
+</section>
+
+<footer>
+  © 2026 CareerLaunch Academy
+</footer>
+
+
+</body>
+</html>
+<footer>
+  © 2026 CareerLaunch Academy <br><br>
+  Developed by <strong>M Sathya Prajith Reddy</strong>, Software Developer.
+  Contact:8309558626
+</footer>               
+<script src="script.js"></script>        
+
